@@ -4,6 +4,12 @@
 
 这个任务假设输入属于上述三种表情之一。面对其他表情，三分类模型仍会给出三个候选中的一个，不能据此认定它能够识别所有情绪。
 
+> 最新 v1.0.2 对照实验和模型权重见 `main` 分支及 Releases 页面。
+
+## 模型权重
+- [v1.0.1 Paper 3-Class Weights](https://github.com/fengdeqin/MMA-Face-Expression-Classifier/releases/tag/v1.0.1)
+- [v1.0.2 Model Weights](https://github.com/fengdeqin/MMA-Face-Expression-Classifier/releases/tag/v1.0.2)
+
 ## 快速开始
 
 推荐 Python 3.11 或 3.12。以下命令从项目根目录运行。
