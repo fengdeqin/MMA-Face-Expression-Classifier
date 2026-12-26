@@ -1,0 +1,12 @@
+.venv/
+.idea/
+__MACOSX/
+.DS_Store
+._*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+runs/
+data/fer2013/
+*.pth
