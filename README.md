@@ -4,6 +4,17 @@
 
 这个任务假设输入属于上述三种表情之一。面对其他表情，三分类模型仍会给出三个候选中的一个，不能据此认定它能够识别所有情绪。
 
+## 版本与权重
+
+- `main`：v1.0.2 对照实验版（三分类 / 七分类 / 情绪倾向对照）。
+- `release/1.0.1-paper-3class`：v1.0.1 论文三分类基线（Accuracy 87%，AUC 0.958）。
+- 预训练权重见 Releases：
+  - [v1.0.2 Model Weights](https://github.com/fengdeqin/MMA-Face-Expression-Classifier/releases/tag/v1.0.2)
+  - [v1.0.1 Paper 3-Class Weights](https://github.com/fengdeqin/MMA-Face-Expression-Classifier/releases/tag/v1.0.1)
+- 大体积 `.keras` 权重通过 Release 附件提供，不直接提交进 Git 代码树。
+
+> 核心对照结果：七分类模型限制候选类别后在 3,838 张三分类测试集上比专项三分类高 2.01 个百分点（多识别 77 张）；直接训练情绪倾向模型比七分类概率合并 Accuracy 高 2.42 个百分点，Macro-F1 高 0.0330（多识别 174 张）。
+
 ## 快速开始
 
 推荐 Python 3.11 或 3.12。以下命令从项目根目录运行。
