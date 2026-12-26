@@ -10,3 +10,5 @@ __pycache__/
 runs/
 data/fer2013/
 *.pth
+
+*.keras
